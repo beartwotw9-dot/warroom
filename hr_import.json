@@ -1,0 +1,123 @@
+{
+  "jobs": [
+    {
+      "title": "工務專員",
+      "dept": "工務",
+      "headcount": 1,
+      "jd_summary": "地區: 中部\n需求: 具現場協調或工程管理經驗\n備註: 熟悉圖面判讀、進度追蹤與跨單位溝通者佳。",
+      "open_date": "2026-05-01",
+      "hr_owner": "林安琪",
+      "status": "招募中"
+    },
+    {
+      "title": "營運專員",
+      "dept": "營運",
+      "headcount": 1,
+      "jd_summary": "地區: 台北\n需求: 採購、行政或流程優化經驗\n備註: 能協助跨部門協作與簡報整理。",
+      "open_date": "2026-05-02",
+      "hr_owner": "周映彤",
+      "status": "招募中"
+    },
+    {
+      "title": "人資助理",
+      "dept": "人資",
+      "headcount": 1,
+      "jd_summary": "地區: 台北\n需求: 招募協作、面試安排與資料整理\n備註: 細心與溝通能力佳。",
+      "open_date": "2026-05-03",
+      "hr_owner": "陳若彤",
+      "status": "招募中"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "吳沛恩",
+      "job_id": null,
+      "applied_at": "2026-04-28",
+      "stage": "初試",
+      "note": "4/28 主動投遞。\n5/02 完成初步電話對談。\n待安排線上初試。",
+      "custom_fields": "{\"position\":\"工務專員\",\"employment\":\"正職\",\"location\":\"中部\",\"channel\":\"求職平台 A\",\"folder\":\"demo-candidate-001\",\"drive_link\":\"https://example.com/demo/candidate-001\"}"
+    },
+    {
+      "name": "張承宇",
+      "job_id": null,
+      "applied_at": "2026-04-29",
+      "stage": "履歷篩選",
+      "note": "具工程背景，已完成履歷初篩，待確認面談時間。",
+      "custom_fields": "{\"position\":\"工務專員\",\"employment\":\"正職\",\"location\":\"中部\",\"channel\":\"求職平台 B\",\"folder\":\"demo-candidate-002\",\"drive_link\":\"https://example.com/demo/candidate-002\"}"
+    },
+    {
+      "name": "李映彤",
+      "job_id": null,
+      "applied_at": "2026-05-01",
+      "stage": "複試",
+      "note": "已完成線上面談，整體表達與流程理解佳。",
+      "custom_fields": "{\"position\":\"營運專員\",\"employment\":\"正職\",\"location\":\"台北\",\"channel\":\"內推\",\"folder\":\"demo-candidate-003\",\"drive_link\":\"https://example.com/demo/candidate-003\"}"
+    },
+    {
+      "name": "林子謙",
+      "job_id": null,
+      "applied_at": "2026-05-01",
+      "stage": "初試",
+      "note": "正在安排實體面談時段。",
+      "custom_fields": "{\"position\":\"營運專員\",\"employment\":\"正職\",\"location\":\"台北\",\"channel\":\"求職平台 A\",\"folder\":\"demo-candidate-004\",\"drive_link\":\"https://example.com/demo/candidate-004\"}"
+    },
+    {
+      "name": "陳安琪",
+      "job_id": null,
+      "applied_at": "2026-05-03",
+      "stage": "錄取",
+      "note": "已完成最終確認，預計下週報到。",
+      "custom_fields": "{\"position\":\"人資助理\",\"employment\":\"正職\",\"location\":\"台北\",\"channel\":\"求職平台 C\",\"folder\":\"demo-candidate-005\",\"drive_link\":\"https://example.com/demo/candidate-005\"}"
+    },
+    {
+      "name": "周成安",
+      "job_id": null,
+      "applied_at": "2026-05-02",
+      "stage": "婉拒",
+      "note": "面談後確認職務方向不一致。",
+      "custom_fields": "{\"position\":\"人資助理\",\"employment\":\"正職\",\"location\":\"台北\",\"channel\":\"求職平台 B\",\"folder\":\"demo-candidate-006\",\"drive_link\":\"https://example.com/demo/candidate-006\"}"
+    }
+  ],
+  "cross_tasks": [
+    {
+      "title": "更新招募模板與 JD 說明",
+      "from_dept": "人資",
+      "to_dept": "人資",
+      "assignee": "林安琪",
+      "priority": "P2",
+      "due_date": "2026-05-12",
+      "status": "進行中",
+      "note": "整理三個職系共用模板，統一文案風格。"
+    },
+    {
+      "title": "建立教育訓練季度規劃",
+      "from_dept": "人資",
+      "to_dept": "人資",
+      "assignee": "陳若彤",
+      "priority": "P2",
+      "due_date": "2026-05-16",
+      "status": "待辦",
+      "note": "先列出每月主題與負責窗口。"
+    },
+    {
+      "title": "彙整工務部門面試評估表",
+      "from_dept": "人資",
+      "to_dept": "工務",
+      "assignee": "周映彤",
+      "priority": "P2",
+      "due_date": "2026-05-09",
+      "status": "進行中",
+      "note": "和用人主管同步評估欄位。"
+    },
+    {
+      "title": "建立示範版新人報到清單",
+      "from_dept": "人資",
+      "to_dept": "營運",
+      "assignee": "林安琪",
+      "priority": "P3",
+      "due_date": "2026-05-20",
+      "status": "待辦",
+      "note": "作為 demo 資料使用。"
+    }
+  ]
+}

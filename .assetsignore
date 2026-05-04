@@ -1,0 +1,7 @@
+_worker.js
+wrangler.jsonc
+schema.sql
+README.md
+.gitignore
+.assetsignore
+functions/

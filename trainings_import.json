@@ -1,0 +1,44 @@
+[
+  {
+    "title": "工班協作與議價策略",
+    "session_no": "第 01 場",
+    "training_date": "2026-05-06",
+    "start_time": "11:30",
+    "end_time": "12:10",
+    "location": "線上會議",
+    "instructor": "王講師",
+    "attendees": "工務, 營運",
+    "drive_link": "https://example.com/demo/training-001",
+    "status": "已排定",
+    "note": "示範資料：含議價節奏與現場協作情境。",
+    "custom_fields": "{\"slides\":\"https://example.com/demo/slides-001\",\"script\":\"https://example.com/demo/script-001\",\"notion_id\":\"demo-training-001\"}"
+  },
+  {
+    "title": "ERP 基礎流程導入",
+    "session_no": "第 02 場",
+    "training_date": "2026-05-08",
+    "start_time": "11:30",
+    "end_time": "12:00",
+    "location": "會議室 A",
+    "instructor": "李顧問",
+    "attendees": "營運, 行政",
+    "drive_link": "https://example.com/demo/training-002",
+    "status": "已完成",
+    "note": "示範資料：介紹模組切換與資料維護。",
+    "custom_fields": "{\"slides\":\"https://example.com/demo/slides-002\",\"script\":\"\",\"notion_id\":\"demo-training-002\"}"
+  },
+  {
+    "title": "設計與現場權責拆解",
+    "session_no": "第 03 場",
+    "training_date": "2026-05-13",
+    "start_time": "11:30",
+    "end_time": "12:10",
+    "location": "線上會議",
+    "instructor": "周講師",
+    "attendees": "工務, 設計",
+    "drive_link": "https://example.com/demo/training-003",
+    "status": "已排定",
+    "note": "示範資料：釐清設計端與現場端接口。",
+    "custom_fields": "{\"slides\":\"https://example.com/demo/slides-003\",\"script\":\"https://example.com/demo/script-003\",\"notion_id\":\"demo-training-003\"}"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "projects": [
+    { "id": 1, "sys": "核心客戶", "cat": "主案", "parent": "A 棟 3 樓", "client": "北辰醫療", "name": "A 棟 3 樓門診區整修工程", "status": "已報價", "notify": "2026-04-02", "quote": "2026-04-08", "signed": null, "start": "2026-04-15", "end": null, "updated_at": "2026-05-04 09:00:00" },
+    { "id": 2, "sys": "核心客戶", "cat": "追加", "parent": "A 棟 3 樓", "client": "北辰醫療", "name": "天花板補強追加案", "status": "已簽回", "notify": null, "quote": "2026-04-09", "signed": "2026-04-11", "start": null, "end": null, "updated_at": "2026-05-04 09:05:00" },
+    { "id": 3, "sys": "核心客戶", "cat": "主案", "parent": "B 棟 6 樓", "client": "北辰婦幼", "name": "病房消防改善工程", "status": "待報價", "notify": "2026-04-10", "quote": null, "signed": null, "start": null, "end": null, "updated_at": "2026-05-04 09:10:00" },
+    { "id": 4, "sys": "合作客戶", "cat": "主案", "parent": "河岸商場", "client": "河岸開發", "name": "商場消防圖面規劃", "status": "已簽回", "notify": null, "quote": "2026-03-20", "signed": "2026-03-28", "start": null, "end": null, "updated_at": "2026-05-04 09:15:00" },
+    { "id": 5, "sys": "合作客戶", "cat": "主案", "parent": "星港總部", "client": "星港能源", "name": "辦公室消防改修", "status": "施工中", "notify": null, "quote": "2026-03-15", "signed": "2026-03-22", "start": "2026-04-01", "end": null, "updated_at": "2026-05-04 09:20:00" },
+    { "id": 6, "sys": "合作客戶", "cat": "主案", "parent": "湖景館", "client": "湖景物業", "name": "年度消防檢修申報", "status": "已報價", "notify": null, "quote": "2026-04-01", "signed": null, "start": null, "end": null, "updated_at": "2026-05-04 09:25:00" },
+    { "id": 7, "sys": "核心客戶", "cat": "主案", "parent": "總院 1-2 樓", "client": "北辰醫療", "name": "灑水頭更新工程", "status": "待報價", "notify": null, "quote": null, "signed": null, "start": null, "end": null, "updated_at": "2026-05-04 09:30:00" },
+    { "id": 8, "sys": "合作客戶", "cat": "主案", "parent": "行政中心", "client": "城南建設", "name": "防火區劃改善案", "status": "新案件", "notify": null, "quote": null, "signed": null, "start": null, "end": null, "updated_at": "2026-05-04 09:35:00" }
+  ],
+  "tasks": [
+    { "id": 1, "project_parent": "星港總部", "category": "消防工程", "task_name": "確認施工進場窗口", "status": "進行中", "owner": "安琪", "priority": "P1", "due_date": "2026-05-06", "done_date": null, "description": "需與客戶確認夜間施工時段與電梯管制。", "next_action": "安琪整理 2 個可行時段回覆客戶", "updated_at": "2026-05-04 09:40:00" },
+    { "id": 2, "project_parent": "星港總部", "category": "消防工程", "task_name": "主幹管保護方案", "status": "進行中", "owner": "承宇", "priority": "P1", "due_date": "2026-05-08", "done_date": null, "description": "先完成示意方案，再交主管審核。", "next_action": "承宇提出初版保護方案", "updated_at": "2026-05-04 09:45:00" },
+    { "id": 3, "project_parent": "A 棟 3 樓", "category": "裝修工程", "task_name": "確認追加項目數量", "status": "已完成", "owner": "若彤", "priority": "P2", "due_date": "2026-05-01", "done_date": "2026-05-01", "description": "現場數量已與工班核對完成。", "next_action": null, "updated_at": "2026-05-04 09:50:00" },
+    { "id": 4, "project_parent": "總院 1-2 樓", "category": "採購", "task_name": "邀請 3 家廠商場勘", "status": "進行中", "owner": "子謙", "priority": "P2", "due_date": "2026-05-09", "done_date": null, "description": "至少完成 3 家廠商現場說明與需求同步。", "next_action": "子謙發送場勘邀請", "updated_at": "2026-05-04 09:55:00" }
+  ],
+  "vendors": [
+    { "id": 1, "client": "北辰醫療", "project_parent": "總院 1-2 樓", "trade": "灑水頭", "vendor_name": "穩固機電", "visit_status": "已場勘", "visit_date": "2026-05-01", "cooperation": "可配合", "quote_status": "待報價", "evaluation": "優先", "remark": "回覆速度快", "updated_at": "2026-05-04 10:00:00" },
+    { "id": 2, "client": "北辰醫療", "project_parent": "總院 1-2 樓", "trade": "灑水頭", "vendor_name": "晨光消防", "visit_status": "已場勘", "visit_date": "2026-05-02", "cooperation": "可配合", "quote_status": "待報價", "evaluation": "觀察", "remark": "需補第二次說明", "updated_at": "2026-05-04 10:05:00" }
+  ],
+  "comms": [
+    { "id": 1, "party": "客戶窗口(王小姐)", "comm_date": "2026-05-02", "method": "電話", "owner": "安琪", "topic": "進場時段與現場管制", "consensus": "先以夜間施工為優先方案", "followup": "整理施工需求並於 5/06 前回覆", "status": "進行中", "updated_at": "2026-05-04 10:10:00" },
+    { "id": 2, "party": "設計顧問(林先生)", "comm_date": "2026-05-01", "method": "會議", "owner": "映彤", "topic": "圖面版本確認", "consensus": "目前以 v3 為報價基準", "followup": "待補充設備清單", "status": "待追蹤", "updated_at": "2026-05-04 10:15:00" }
+  ],
+  "ai_tasks": [
+    { "id": 1, "task_type": "對外文案撰寫", "task_name": "施工排程說明文案", "owner": "安琪", "status": "待審核", "reviewer": "主管", "remark": "先整理成客戶版說明信", "updated_at": "2026-05-04 10:20:00" },
+    { "id": 2, "task_type": "方案生成", "task_name": "主幹管保護示意草案", "owner": "承宇", "status": "進行中", "reviewer": "主管", "remark": "先出 2 版示意圖與風險比較", "updated_at": "2026-05-04 10:25:00" }
+  ],
+  "contracts": [
+    { "id": 1, "code": "CT-001", "name": "北辰醫療年度維護合約", "client": "北辰醫療", "amount": 1200000, "start_date": "2026-01-01", "end_date": "2026-05-09", "status": "執行中", "owner": "映彤", "attachment_url": "https://example.com/demo/contract-001", "note": "接近到期，用於首頁提醒示範。", "custom_fields": "{}", "created_at": "2026-05-04 10:30:00", "updated_at": "2026-05-04 10:30:00" },
+    { "id": 2, "code": "CT-002", "name": "星港總部改修專案合約", "client": "星港能源", "amount": 860000, "start_date": "2026-03-15", "end_date": "2026-06-15", "status": "執行中", "owner": "承宇", "attachment_url": "https://example.com/demo/contract-002", "note": "施工中。", "custom_fields": "{}", "created_at": "2026-05-04 10:35:00", "updated_at": "2026-05-04 10:35:00" }
+  ],
+  "op_projects": [
+    { "id": 1, "name": "北辰醫療維護案", "contract_id": 1, "pm": "映彤", "start_date": "2026-01-05", "end_date": "2026-05-09", "progress": 82, "budget": 1200000, "risk_level": "中", "status": "執行中", "custom_fields": "{}", "created_at": "2026-05-04 10:40:00", "updated_at": "2026-05-04 10:40:00" },
+    { "id": 2, "name": "星港總部消防改修", "contract_id": 2, "pm": "承宇", "start_date": "2026-04-01", "end_date": "2026-06-15", "progress": 47, "budget": 860000, "risk_level": "中", "status": "執行中", "custom_fields": "{}", "created_at": "2026-05-04 10:45:00", "updated_at": "2026-05-04 10:45:00" }
+  ],
+  "op_milestones": [
+    { "id": 1, "project_id": 1, "title": "完成維護合約續約確認", "milestone_date": "2026-05-08", "status": "待辦", "note": "需在到期前完成續約確認。", "created_at": "2026-05-04 10:50:00", "updated_at": "2026-05-04 10:50:00" },
+    { "id": 2, "project_id": 2, "title": "完成第二階段現場驗收", "milestone_date": "2026-05-10", "status": "待辦", "note": "驗收後才能進下一階段。", "created_at": "2026-05-04 10:55:00", "updated_at": "2026-05-04 10:55:00" }
+  ],
+  "systems": [
+    { "id": 1, "name": "戰勤板前台", "owner": "子謙", "version": "v1.2.0", "stage": "開發中", "todos": "優化行事曆整合與匯出功能", "last_updated": "2026-05-03", "custom_fields": "{}", "created_at": "2026-05-04 11:00:00", "updated_at": "2026-05-04 11:00:00" }
+  ],
+  "hr_jobs": [
+    { "id": 1, "code": "HR-001", "title": "工務專員", "dept": "工務", "headcount": 1, "salary_min": 38000, "salary_max": 48000, "jd_summary": "具現場協調或工程管理經驗，熟悉圖面判讀與進度追蹤。", "open_date": "2026-05-01", "hr_owner": "林安琪", "status": "招募中", "custom_fields": "{}", "created_at": "2026-05-04 11:05:00", "updated_at": "2026-05-04 11:05:00" },
+    { "id": 2, "code": "HR-002", "title": "營運專員", "dept": "營運", "headcount": 1, "salary_min": 36000, "salary_max": 46000, "jd_summary": "協助採購、行政與流程優化，能跨部門協作。", "open_date": "2026-05-02", "hr_owner": "周映彤", "status": "招募中", "custom_fields": "{}", "created_at": "2026-05-04 11:10:00", "updated_at": "2026-05-04 11:10:00" }
+  ],
+  "hr_candidates": [
+    { "id": 1, "name": "吳沛恩", "job_id": 1, "applied_at": "2026-04-28", "stage": "初試", "first_interview_date": "2026-05-05 10:00", "first_interview_result": "待定", "second_interview_date": null, "second_interview_result": null, "interviewers": "林安琪", "rating": "A", "expected_start_date": "2026-05-20", "note": "待安排線上初試。", "custom_fields": "{\"position\":\"工務專員\",\"employment\":\"正職\",\"location\":\"中部\",\"channel\":\"求職平台 A\",\"folder\":\"demo-candidate-001\",\"drive_link\":\"https://example.com/demo/candidate-001\"}", "created_at": "2026-05-04 11:15:00", "updated_at": "2026-05-04 11:15:00" },
+    { "id": 2, "name": "李映彤", "job_id": 2, "applied_at": "2026-05-01", "stage": "複試", "first_interview_date": "2026-05-03 14:00", "first_interview_result": "通過", "second_interview_date": "2026-05-07 15:00", "second_interview_result": "待定", "interviewers": "周映彤", "rating": "A", "expected_start_date": "2026-05-18", "note": "已完成線上面談。", "custom_fields": "{\"position\":\"營運專員\",\"employment\":\"正職\",\"location\":\"台北\",\"channel\":\"內推\",\"folder\":\"demo-candidate-003\",\"drive_link\":\"https://example.com/demo/candidate-003\"}", "created_at": "2026-05-04 11:20:00", "updated_at": "2026-05-04 11:20:00" },
+    { "id": 3, "name": "陳安琪", "job_id": 2, "applied_at": "2026-05-03", "stage": "錄取", "first_interview_date": "2026-05-04 11:00", "first_interview_result": "通過", "second_interview_date": "2026-05-05 13:30", "second_interview_result": "通過", "interviewers": "陳若彤", "rating": "A", "expected_start_date": "2026-05-12", "note": "已完成最終確認。", "custom_fields": "{\"position\":\"人資助理\",\"employment\":\"正職\",\"location\":\"台北\",\"channel\":\"求職平台 C\",\"folder\":\"demo-candidate-005\",\"drive_link\":\"https://example.com/demo/candidate-005\"}", "created_at": "2026-05-04 11:25:00", "updated_at": "2026-05-04 11:25:00" }
+  ],
+  "hr_interviews": [
+    { "id": 1, "candidate_id": 1, "interview_type": "線上初試", "scheduled_at": "2026-05-05 10:00", "location": "Google Meet", "interviewers": "林安琪", "result": "待定", "note": "示範用面談行程", "created_at": "2026-05-04 11:30:00", "updated_at": "2026-05-04 11:30:00" },
+    { "id": 2, "candidate_id": 2, "interview_type": "實體複試", "scheduled_at": "2026-05-07 15:00", "location": "台北辦公室", "interviewers": "周映彤, 成安", "result": "待定", "note": "複試示範資料", "created_at": "2026-05-04 11:35:00", "updated_at": "2026-05-04 11:35:00" }
+  ],
+  "cross_tasks": [
+    { "id": 1, "title": "更新招募模板與 JD 說明", "from_dept": "人資", "to_dept": "人資", "assignee": "林安琪", "priority": "P2", "due_date": "2026-05-12", "status": "進行中", "related_entity_type": null, "related_entity_id": null, "note": "整理三個職系共用模板，統一文案風格。", "custom_fields": "{}", "created_at": "2026-05-04 11:40:00", "updated_at": "2026-05-04 11:40:00" },
+    { "id": 2, "title": "建立教育訓練季度規劃", "from_dept": "人資", "to_dept": "人資", "assignee": "陳若彤", "priority": "P2", "due_date": "2026-05-16", "status": "待辦", "related_entity_type": null, "related_entity_id": null, "note": "先列出每月主題與負責窗口。", "custom_fields": "{}", "created_at": "2026-05-04 11:45:00", "updated_at": "2026-05-04 11:45:00" }
+  ],
+  "admin_items": [
+    { "id": 1, "title": "整理共用範本資料夾", "category": "行政", "owner": "若彤", "due_date": "2026-05-11", "status": "待辦", "note": "補齊示範檔名與說明。", "custom_fields": "{}", "created_at": "2026-05-04 11:50:00", "updated_at": "2026-05-04 11:50:00" }
+  ],
+  "meetings": [
+    { "id": 1, "dept": "gongwu", "title": "工務週會示範", "meeting_date": "2026-05-02", "start_time": "10:00", "end_time": "10:30", "location": "會議室 A", "host": "安琪", "recorder": "若彤", "status": "完成", "content_md": "## 週會重點\n- 專案節點追蹤\n- 廠商場勘安排", "transcript": "這是一份示範逐字稿。", "drive_link": "https://example.com/demo/meeting-001", "custom_fields": "{}", "created_at": "2026-05-04 11:55:00", "updated_at": "2026-05-04 11:55:00" },
+    { "id": 2, "dept": "op", "title": "營運專案同步示範", "meeting_date": "2026-05-03", "start_time": "14:00", "end_time": "14:30", "location": "線上會議", "host": "映彤", "recorder": "成安", "status": "完成", "content_md": "## 同步重點\n- 合約到期提醒\n- 里程碑排程", "transcript": "這是一份示範逐字稿。", "drive_link": "https://example.com/demo/meeting-002", "custom_fields": "{}", "created_at": "2026-05-04 12:00:00", "updated_at": "2026-05-04 12:00:00" }
+  ],
+  "trainings": [
+    { "id": 1, "title": "工班協作與議價策略", "session_no": "第 01 場", "training_date": "2026-05-06", "start_time": "11:30", "end_time": "12:10", "location": "線上會議", "instructor": "王講師", "attendees": "工務, 營運", "drive_link": "https://example.com/demo/training-001", "status": "已排定", "note": "示範資料：含議價節奏與現場協作情境。", "custom_fields": "{\"slides\":\"https://example.com/demo/slides-001\",\"script\":\"https://example.com/demo/script-001\",\"notion_id\":\"demo-training-001\"}", "created_at": "2026-05-04 12:05:00", "updated_at": "2026-05-04 12:05:00" },
+    { "id": 2, "title": "ERP 基礎流程導入", "session_no": "第 02 場", "training_date": "2026-05-08", "start_time": "11:30", "end_time": "12:00", "location": "會議室 A", "instructor": "李顧問", "attendees": "營運, 行政", "drive_link": "https://example.com/demo/training-002", "status": "已完成", "note": "示範資料：介紹模組切換與資料維護。", "custom_fields": "{\"slides\":\"https://example.com/demo/slides-002\",\"script\":\"\",\"notion_id\":\"demo-training-002\"}", "created_at": "2026-05-04 12:10:00", "updated_at": "2026-05-04 12:10:00" }
+  ]
+}
